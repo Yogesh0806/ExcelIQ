@@ -1,24 +1,16 @@
 # ExcelIQ | Automated Excel & CSV Analytics Platform
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Streamlit-Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
-  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
-</p>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />   \<img src="[https://img.shields.io/badge/Streamlit-Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Application-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas" />   \<img src="[https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy" />   \<img src="[https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)" alt="Plotly" /> \</p>
+
 \<p align="center">   \<strong>From raw spreadsheet data to meaningful analysis and interactive visualizations.\</strong> \</p>
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/Yogesh0806/ExcelIQ](https://github.com/Yogesh0806/ExcelIQ)">GitHub Repository\</a> •
-&#x20; \<a href="[https://github.com/Yogesh0806/ExcelIQ/issues](https://github.com/Yogesh0806/ExcelIQ/issues)">Report an Issue\</a> •
-&#x20; \<a href="[https://www.linkedin.com/in/yogesh-yadav-b0b457330/](https://www.linkedin.com/in/yogesh-yadav-b0b457330/)">LinkedIn\</a>
-\</p>
+\<p align="center">   \<a href="[https://github.com/Yogesh0806/ExcelIQ](https://github.com/Yogesh0806/ExcelIQ)">GitHub Repository\</a> •   \<a href="[https://github.com/Yogesh0806/ExcelIQ/issues](https://github.com/Yogesh0806/ExcelIQ/issues)">Report an Issue\</a> •   \<a href="[https://www.linkedin.com/in/yogesh-yadav-b0b457330/](https://www.linkedin.com/in/yogesh-yadav-b0b457330/)">LinkedIn\</a> \</p>
 
 ---
 
 ## 1. Project Overview
 
-**ExcelIQ** is a Python-based spreadsheet analytics application developed to streamline the process of data ingestion, data quality assessment, data cleaning, statistical analysis, and interactive visualization.
+**ExcelIQ** is a Python-based spreadsheet analytics application developed to streamline data ingestion, data quality assessment, data cleaning, statistical analysis, and interactive visualization.
 
 Built using Streamlit, Pandas, NumPy, and Plotly, the platform provides a unified interface for transforming raw Excel and CSV datasets into structured, analysis-ready information.
 
@@ -78,7 +70,7 @@ The original uploaded dataset is maintained separately from the cleaned working 
 
 The analytics section provides statistical summaries and exploratory analysis capabilities.
 
-**Descriptive statistics**
+**Descriptive Statistics**
 
 - Mean
 - Median
@@ -87,19 +79,19 @@ The analytics section provides statistical summaries and exploratory analysis ca
 - Quartiles and percentiles
 - Distribution summaries
 
-**Column analysis**
+**Column Analysis**
 
 - Numerical-column analysis.
 - Categorical-value frequency analysis.
 - Column-level statistical summaries.
 
-**Correlation analysis**
+**Correlation Analysis**
 
 - Pearson correlation.
 - Spearman rank correlation.
 - Kendall rank correlation.
 
-**Outlier analysis**
+**Outlier Analysis**
 
 - Interquartile Range (IQR) method.
 - Z-score method.
@@ -195,15 +187,7 @@ Users can prepare and download processed datasets in supported formats.
 
 ### Primary Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="42" alt="Python" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=streamlit](https://skillicons.dev/icons?i=streamlit)" height="42" alt="Streamlit" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=pandas](https://skillicons.dev/icons?i=pandas)" height="42" alt="Pandas" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=numpy](https://skillicons.dev/icons?i=numpy)" height="42" alt="NumPy" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=plotly](https://skillicons.dev/icons?i=plotly)" height="42" alt="Plotly" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="42" alt="Git" />
-&#x20; \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="42" alt="GitHub" />
-\</p>
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="42" alt="Python" />   \<img src="[https://skillicons.dev/icons?i=streamlit](https://skillicons.dev/icons?i=streamlit)" height="42" alt="Streamlit" />   \<img src="[https://skillicons.dev/icons?i=pandas](https://skillicons.dev/icons?i=pandas)" height="42" alt="Pandas" />   \<img src="[https://skillicons.dev/icons?i=numpy](https://skillicons.dev/icons?i=numpy)" height="42" alt="NumPy" />   \<img src="[https://skillicons.dev/icons?i=plotly](https://skillicons.dev/icons?i=plotly)" height="42" alt="Plotly" />   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="42" alt="Git" />   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="42" alt="GitHub" /> \</p>
 
 | Technology  | Application                       |
 | ----------- | --------------------------------- |
@@ -262,7 +246,7 @@ ExcelIQ/
 - Python 3.13
 - Git
 - pip
-- A supported operating system: Windows, macOS, or Linux
+- Windows, macOS, or Linux
 
 ### Step 1: Clone the Repository
 
@@ -369,7 +353,7 @@ These enhancements represent potential future development and are not claimed as
 
 ## 10. Project Status
 
-**Status:** Active Development
+**Status:** Completed
 
 ExcelIQ is being developed as an integrated spreadsheet analytics application, with a focus on practical data-processing workflows, statistical analysis, interactive visualization, and accessible reporting.
 
@@ -389,4 +373,7 @@ No open-source license has currently been specified for this repository. All rig
 
 ---
 
-\<p align="center">   \<strong>ExcelIQ\</strong>\<br/>   Turning spreadsheet data into structured, actionable insights. \</p>
+\<p align="center">
+&#x20; \<strong>ExcelIQ\</strong>\<br/>
+&#x20; Turning spreadsheet data into structured, actionable insights.
+\</p>
