@@ -1,10 +1,8 @@
 # ExcelIQ | Automated Excel & CSV Analytics Platform
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python" />   \<img src="[https://img.shields.io/badge/Streamlit-Application-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-Application-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" alt="Streamlit" />   \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas" />   \<img src="[https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy" />   \<img src="[https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge&logo=plotly&logoColor=white](https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge\&logo=plotly\&logoColor=white)" alt="Plotly" /> \</p>
+**From raw spreadsheet data to meaningful analysis and interactive visualizations.**
 
-\<p align="center">   \<strong>From raw spreadsheet data to meaningful analysis and interactive visualizations.\</strong> \</p>
-
-\<p align="center">   \<a href="[https://github.com/Yogesh0806/ExcelIQ](https://github.com/Yogesh0806/ExcelIQ)">GitHub Repository\</a> •   \<a href="[https://github.com/Yogesh0806/ExcelIQ/issues](https://github.com/Yogesh0806/ExcelIQ/issues)">Report an Issue\</a> •   \<a href="[https://www.linkedin.com/in/yogesh-yadav-b0b457330/](https://www.linkedin.com/in/yogesh-yadav-b0b457330/)">LinkedIn\</a> \</p>
+[GitHub Repository](https://github.com/Yogesh0806/ExcelIQ) • [Report an Issue](https://github.com/Yogesh0806/ExcelIQ/issues) • [LinkedIn](https://www.linkedin.com/in/yogesh-yadav-b0b457330/)
 
 ---
 
@@ -187,29 +185,27 @@ Users can prepare and download processed datasets in supported formats.
 
 ### Primary Technologies
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="42" alt="Python" />   \<img src="[https://skillicons.dev/icons?i=streamlit](https://skillicons.dev/icons?i=streamlit)" height="42" alt="Streamlit" />   \<img src="[https://skillicons.dev/icons?i=pandas](https://skillicons.dev/icons?i=pandas)" height="42" alt="Pandas" />   \<img src="[https://skillicons.dev/icons?i=numpy](https://skillicons.dev/icons?i=numpy)" height="42" alt="NumPy" />   \<img src="[https://skillicons.dev/icons?i=plotly](https://skillicons.dev/icons?i=plotly)" height="42" alt="Plotly" />   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="42" alt="Git" />   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="42" alt="GitHub" /> \</p>
-
-| Technology  | Application                       |
-| ----------- | --------------------------------- |
-| Python 3.13 | Core application development      |
-| Streamlit   | Interactive application interface |
-| Pandas      | Data manipulation and analysis    |
-| NumPy       | Numerical computation             |
-| Plotly      | Interactive visualization         |
-| SciPy       | Statistical computation           |
-| OpenPyXL    | Excel workbook processing         |
-| xlrd        | Legacy Excel file reading         |
-| XlsxWriter  | Excel workbook generation         |
+| Technology | Application |
+|---|---|
+| Python 3.13 | Core application development |
+| Streamlit | Interactive application interface |
+| Pandas | Data manipulation and analysis |
+| NumPy | Numerical computation |
+| Plotly | Interactive visualization |
+| SciPy | Statistical computation |
+| OpenPyXL | Excel workbook processing |
+| xlrd | Legacy Excel file reading |
+| XlsxWriter | Excel workbook generation |
 
 ### Additional Dependencies
 
-| Library      | Intended Role                      |
-| ------------ | ---------------------------------- |
-| Statsmodels  | Statistical modelling              |
+| Library | Intended Role |
+|---|---|
+| Statsmodels | Statistical modelling |
 | Scikit-learn | Machine learning and preprocessing |
-| SQLAlchemy   | Database integration               |
-| ReportLab    | PDF document generation            |
-| pytest       | Automated testing                  |
+| SQLAlchemy | Database integration |
+| ReportLab | PDF document generation |
+| pytest | Automated testing |
 
 *Additional dependencies are included in `requirements.txt`; they are not all currently used by the main application.*
 
@@ -353,15 +349,15 @@ These enhancements represent potential future development and are not claimed as
 
 ## 10. Project Status
 
-**Status:** Completed
+**Status: Completed**
 
-ExcelIQ is being developed as an integrated spreadsheet analytics application, with a focus on practical data-processing workflows, statistical analysis, interactive visualization, and accessible reporting.
+ExcelIQ is an integrated spreadsheet analytics application focused on practical data-processing workflows, statistical analysis, interactive visualization, and accessible reporting.
 
 ## 11. Author
 
 **Yogesh Yadav**
 
-Data Analytics & Python | Power BI & Business Analyst
+Data Science Undergraduate | Data Analytics & Python
 
 - **GitHub:** [@Yogesh0806](https://github.com/Yogesh0806)
 - **LinkedIn:** [Yogesh Yadav](https://www.linkedin.com/in/yogesh-yadav-b0b457330/)
@@ -373,7 +369,8 @@ No open-source license has currently been specified for this repository. All rig
 
 ---
 
-\<p align="center">
-&#x20; \<strong>ExcelIQ\</strong>\<br/>
-&#x20; Turning spreadsheet data into structured, actionable insights.
-\</p>
+<p align="center">
+  <strong>ExcelIQ</strong>
+  <br />
+  Turning spreadsheet data into structured, actionable insights.
+</p>
