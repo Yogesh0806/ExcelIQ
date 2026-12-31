@@ -1,241 +1,349 @@
 # ExcelIQ | Automated Excel & CSV Analytics Platform
 
-**From raw spreadsheet data to meaningful analysis and interactive visualizations.**
+**Transform raw spreadsheet data into meaningful analysis, data-quality insights, and interactive visualizations.**
 
-[GitHub Repository](https://github.com/Yogesh0806/ExcelIQ) • [Report an Issue](https://github.com/Yogesh0806/ExcelIQ/issues) • [LinkedIn](https://www.linkedin.com/in/yogesh-yadav-b0b457330/)
+[GitHub Repository](https://github.com/Yogesh0806/ExcelIQ) · [Report an Issue](https://github.com/Yogesh0806/ExcelIQ/issues) · [LinkedIn](https://www.linkedin.com/in/yogesh-yadav-b0b457330/)
+
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Business Intelligence](https://img.shields.io/badge/Business%20Intelligence-1E3A8A?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![OpenPyXL](https://img.shields.io/badge/OpenPyXL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## 1. Project Overview
 
-**ExcelIQ** is a Python-based spreadsheet analytics application developed to streamline data ingestion, data quality assessment, data cleaning, statistical analysis, and interactive visualization.
+**ExcelIQ** is a Python-based spreadsheet analytics platform built to simplify data ingestion, data-quality assessment, data cleaning, statistical analysis, and interactive visualization.
 
-Built using Streamlit, Pandas, NumPy, and Plotly, the platform provides a unified interface for transforming raw Excel and CSV datasets into structured, analysis-ready information.
+Developed using Streamlit, Pandas, NumPy, SciPy, and Plotly, ExcelIQ provides a unified environment for converting raw Excel and CSV datasets into structured, analysis-ready information.
 
-Traditional spreadsheet analysis often involves repetitive manual operations, disconnected tools, and time-consuming reporting workflows. ExcelIQ addresses these challenges by integrating essential analytical operations into a single application.
-
-Users can upload datasets, examine their structure, identify data-quality issues, apply cleaning operations, explore statistical patterns, construct interactive dashboards, and export processed datasets.
+Instead of performing repetitive spreadsheet operations manually or switching between multiple tools, users can upload their datasets, inspect data quality, clean inconsistencies, perform exploratory analysis, build interactive dashboards, generate analytical observations, and export processed data.
 
 ### Project Objectives
 
-- Automate common spreadsheet data-analysis workflows.
-- Simplify data-quality inspection and preprocessing.
-- Provide accessible statistical analysis without writing SQL or Python queries.
-- Generate interactive, configurable data visualizations.
-- Produce rule-based analytical observations from actual dataset values.
-- Reduce repetitive manual spreadsheet operations.
+- Simplify and streamline spreadsheet analytics workflows.
+- Automate common data-quality assessment tasks.
+- Provide interactive data-cleaning and preprocessing capabilities.
+- Perform statistical and exploratory data analysis.
+- Build configurable and interactive visualizations.
+- Generate rule-based insights from actual dataset values.
+- Export original and processed datasets in commonly used formats.
 
-## 2. Core Features
+---
 
-### 2.1 Data Ingestion & Dataset Exploration
+## 2. Application Preview
 
-- Import CSV and Excel workbooks.
-- Support for `.csv`, `.xlsx`, and `.xls` formats.
-- Read Excel workbooks containing multiple worksheets.
-- Select individual worksheets for analysis.
-- Display dataset previews with configurable row limits.
-- Identify dataset dimensions, column names, and data types.
-- Inspect missing values and duplicate records.
-- Handle unsupported, empty, and oversized uploads.
+ExcelIQ provides a multi-section interface covering the complete spreadsheet analytics workflow.
 
-### 2.2 Data Profiling & Quality Assessment
+### Home
 
-- Dataset-level structural analysis.
-- Numerical, categorical, text, date/time, and Boolean column classification.
-- Column-level missing-value assessment.
-- Duplicate-record identification.
+The starting point of the application, providing workflow guidance, supported file formats, and information about the currently loaded dataset.
+
+![ExcelIQ Home Page](Images/home_page.png)
+
+### Data Overview
+
+Explore dataset dimensions, column information, data types, missing values, duplicate records, and data-quality summaries.
+
+![ExcelIQ Data Overview](Images/demo_dataOverview.png)
+
+### Data Cleaning
+
+Apply configurable cleaning operations, handle missing values, remove duplicates, standardize column names, and convert data types while retaining the original dataset.
+
+![ExcelIQ Data Cleaning](Images/Demo_cleaning.png)
+
+### Analytics
+
+Perform descriptive statistical analysis, inspect numerical and categorical columns, analyze correlations, and detect potential outliers.
+
+![ExcelIQ Analytics](Images/Demo%20Analytics.png)
+
+### Interactive Dashboard
+
+Create configurable charts, select data fields and aggregation methods, and arrange visualizations in a flexible dashboard layout.
+
+![ExcelIQ Dashboard](Images/Demo_Dashboard.png)
+
+### Automated Insights
+
+Explore dataset-level observations and data-quality findings generated through predefined analytical and statistical rules.
+
+![ExcelIQ Insights](Images/Demo_Insights.png)
+
+---
+
+## 3. Core Features
+
+### 3.1 Data Ingestion & Dataset Exploration
+
+- Upload CSV and Excel datasets.
+- Support for `.csv`, `.xlsx`, and `.xls` file formats.
+- Multi-worksheet Excel workbook support.
+- Interactive worksheet selection.
+- Configurable dataset preview.
+- Dataset dimensions and column inspection.
+- Automatic column-type classification.
+- CSV encoding support and delimiter detection.
+- File validation and error handling.
+- Configurable upload-size restrictions.
+
+### 3.2 Data Profiling & Quality Assessment
+
+Analyze the structure and quality of uploaded datasets.
+
+- Dataset row and column counts.
+- Numeric, categorical, text, date/time, and Boolean column classification.
+- Missing-value identification and percentage calculation.
+- Duplicate-record detection.
 - Unique-value and cardinality analysis.
-- Data-quality indicators and summary metrics.
-- Identification of potential data inconsistencies.
+- Completely empty row and column identification.
+- Column-level data summaries.
+- Dataset-quality indicators.
 
-### 2.3 Data Cleaning & Preprocessing
+### 3.3 Data Cleaning & Preprocessing
 
-ExcelIQ provides an interactive data-cleaning workflow for preparing datasets for further analysis.
+ExcelIQ provides configurable preprocessing operations to prepare datasets for further analysis.
 
-Key operations include:
+**Available operations:**
 
-- Missing-value handling using configurable strategies.
-- Duplicate-record removal.
-- Column-name standardization.
-- Whitespace normalization.
-- Data-type inspection and conversion.
-- Review of potential outliers.
-- Cleaning-operation summaries.
+- Handle missing numerical values using mean, median, mode, or zero.
+- Handle missing categorical and text values using mode or a custom value.
+- Remove rows containing selected missing values.
+- Remove completely empty rows and columns.
+- Detect and remove duplicate records.
+- Trim unnecessary whitespace.
+- Standardize column names.
+- Convert selected columns into numeric, date/time, text, category, or Boolean types.
+- Review cleaning operations through an execution summary.
 
-The original uploaded dataset is maintained separately from the cleaned working dataset, allowing users to compare and select the appropriate data source.
+**Original Data Preservation**
 
-### 2.4 Statistical & Exploratory Data Analysis
+The uploaded dataset is maintained separately from the cleaned working dataset. Cleaning operations are applied to a copy, allowing users to compare the original and cleaned data and reset the working dataset when required.
 
-The analytics section provides statistical summaries and exploratory analysis capabilities.
+### 3.4 Statistical Analysis & Exploratory Data Analysis
+
+Explore numerical, categorical, and date-based information through statistical summaries and visual analysis.
 
 **Descriptive Statistics**
 
-- Mean
-- Median
+- Count
+- Mean and median
 - Standard deviation
 - Minimum and maximum
 - Quartiles and percentiles
-- Distribution summaries
+- Range
+- Skewness and kurtosis
 
-**Column Analysis**
+**Categorical Analysis**
 
-- Numerical-column analysis.
-- Categorical-value frequency analysis.
-- Column-level statistical summaries.
+- Frequency distribution.
+- Unique-value counts.
+- Most frequent values.
+- Percentage distribution.
+- Top-category analysis.
 
 **Correlation Analysis**
 
 - Pearson correlation.
 - Spearman rank correlation.
 - Kendall rank correlation.
+- Correlation matrix and heatmap.
+- Identification of strong and weak correlation pairs.
 
-**Outlier Analysis**
+**Outlier Detection**
 
 - Interquartile Range (IQR) method.
 - Z-score method.
 - Configurable detection thresholds.
-- Outlier distribution and inspection.
+- Outlier counts and distribution analysis.
 
-### 2.5 Interactive Dashboard & Visualization
+**Additional Analysis**
 
-ExcelIQ uses Plotly to create interactive visualizations based on uploaded datasets.
+- Numerical distribution analysis.
+- Histogram and box-plot analysis.
+- Date-range and time-based exploration.
+- Shapiro-Wilk normality testing where applicable.
 
-Supported visualization types include:
+### 3.5 Interactive Dashboard & Data Visualization
 
-- Bar charts
-- Line charts
-- Scatter plots
-- Histograms
-- Box plots
-- Pie charts
-- Area charts
-- Heatmaps
+ExcelIQ uses Plotly to create interactive charts from uploaded datasets.
 
-Dashboard capabilities include:
+**Supported Chart Types**
 
-- Add and remove charts.
-- Configure chart dimensions and data fields.
-- Select aggregation methods.
-- Customize dashboard layout.
+- Bar Chart
+- Line Chart
+- Scatter Plot
+- Histogram
+- Box Plot
+- Pie Chart
+- Area Chart
+- Heatmap
+
+**Dashboard Capabilities**
+
+- Add multiple charts.
+- Remove individual charts.
+- Clear the complete dashboard.
+- Configure chart types and data fields.
+- Select aggregation methods such as Sum, Mean, Median, Count, Min, and Max.
+- Configure chart grouping and sorting.
+- Apply date-based grouping for time-series visualizations.
 - Generate suggested charts based on dataset characteristics.
-- Explore data through interactive Plotly visualizations.
+- Choose one-chart or two-chart row layouts.
 
-### 2.6 Automated Analytical Insights
+### 3.6 Automated Analytical Insights
 
-ExcelIQ includes a rule-based insights engine that evaluates dataset characteristics and generates observations.
+ExcelIQ includes a rule-based analytical insights engine that evaluates uploaded data and generates observations.
 
 It identifies:
 
-- Potential data-quality problems.
+- Dataset structure and dimensions.
 - Missing-value patterns.
-- Duplicate-record observations.
-- Statistical characteristics.
-- Unusual numerical patterns.
-- Relevant dataset-level findings.
+- Duplicate records.
+- Empty rows and columns.
+- Potential data-quality problems.
+- Constant and identifier-like columns.
+- Numerical characteristics and unusual patterns.
+- Relevant dataset-level observations.
 
-Insights are generated through predefined statistical and analytical rules applied to actual uploaded data. The application does not depend on generative AI or external language-model APIs.
+Insights are generated using predefined statistical and analytical rules applied to actual dataset values.
 
-### 2.7 Data Export & Reporting
+**Important:** The insights engine is rule-based. It does not use generative AI, external LLM APIs, or AI-generated explanations.
 
-Users can prepare and download processed datasets in supported formats.
+### 3.7 Data Export & Reporting
 
-- CSV export.
-- Excel workbook export.
-- Original and cleaned dataset selection.
-- Configurable CSV encoding.
-- Configurable CSV delimiters.
-- Custom Excel worksheet names.
-- Optional column-summary worksheet in Excel exports.
-- Export previews and file preparation feedback.
+Export original or cleaned datasets in supported formats.
 
-## 3. Application Workflow
+**CSV Export**
+
+- CSV file generation.
+- Configurable text encoding.
+- Configurable delimiters.
+- Custom output filenames.
+
+**Excel Export**
+
+- Excel workbook generation.
+- Custom worksheet names.
+- Optional column-summary worksheet.
+- Custom output filenames.
+
+Users can preview the selected dataset and prepare the export before downloading the generated file.
+
+---
+
+## 4. Application Workflow
+
+ExcelIQ follows a structured workflow from data ingestion to final export.
 
 ```text
-       Excel / CSV Dataset
-               |
-               v
-       File Upload & Validation
-               |
-               v
-       Dataset Ingestion
-               |
-               v
-       Data Preview & Profiling
-               |
-               v
-       Data Quality Assessment
-               |
-               v
-       Data Cleaning & Preprocessing
-               |
-               v
-       Statistical Analysis & EDA
-               |
-               v
-       Interactive Dashboard
-               |
-               v
-       Rule-Based Insights
-               |
-               v
-       CSV / Excel Export
+             Excel / CSV Dataset
+                      |
+                      v
+              File Upload
+                      |
+                      v
+           Validation & Ingestion
+                      |
+                      v
+             Data Overview
+                      |
+                      v
+         Data Profiling & Quality
+                      |
+                      v
+          Data Cleaning & Processing
+                      |
+                      v
+         Statistical Analysis & EDA
+                      |
+                      v
+          Interactive Dashboard
+                      |
+                      v
+             Automated Insights
+                      |
+                      v
+             Data Export
+                /         \
+               v           v
+             CSV         Excel
 ```
 
-## 4. Technology Stack
+---
 
-### Primary Technologies
+## 5. Technology Stack
 
-| Technology | Application |
+### Core Technologies
+
+| Technology | Purpose |
 |---|---|
-| Python 3.13 | Core application development |
-| Streamlit | Interactive application interface |
+| Python 3.13 | Application development and processing |
+| Streamlit | Interactive web application interface |
 | Pandas | Data manipulation and analysis |
 | NumPy | Numerical computation |
-| Plotly | Interactive visualization |
-| SciPy | Statistical computation |
-| OpenPyXL | Excel workbook processing |
-| xlrd | Legacy Excel file reading |
+| SciPy | Statistical analysis |
+| Plotly | Interactive data visualization |
+| OpenPyXL | Excel workbook reading and writing |
+| xlrd | Legacy `.xls` file reading |
 | XlsxWriter | Excel workbook generation |
 
-### Additional Dependencies
+### Development & Testing
 
-| Library | Intended Role |
+| Technology | Purpose |
 |---|---|
-| Statsmodels | Statistical modelling |
-| Scikit-learn | Machine learning and preprocessing |
-| SQLAlchemy | Database integration |
-| ReportLab | PDF document generation |
-| pytest | Automated testing |
+| Git | Version control |
+| GitHub | Source code management |
+| pytest | Python testing framework |
 
-*Additional dependencies are included in `requirements.txt`; they are not all currently used by the main application.*
+The current `requirements.txt` also includes Statsmodels, Scikit-learn, SQLAlchemy, and ReportLab. These are additional listed dependencies and are not presented as implemented application features.
 
-## 5. Project Structure
+---
 
-The project follows a compact architecture to keep the application easy to configure, run, and maintain.
+## 6. Project Structure
 
 ```text
 ExcelIQ/
 │
+├── Images/
+│   ├── home_page.png
+│   ├── demo_dataOverview.png
+│   ├── Demo_cleaning.png
+│   ├── Demo Analytics.png
+│   ├── Demo_Dashboard.png
+│   └── Demo_Insights.png
+│
 ├── app.py
-│   └── Main Streamlit application, analytical functions,
-│       data-processing workflows and visualizations
+│   └── Main Streamlit application
+│       Data processing, cleaning, analytics,
+│       visualization, insights and export
 │
 ├── config.py
 │   └── Centralized application configuration,
-│       file settings, analysis parameters and chart settings
+│       file settings and analysis parameters
 │
 ├── requirements.txt
-│   └── Python project dependencies
+│   └── Python dependencies
 │
 ├── .gitignore
-│   └── Excludes virtual environments, temporary files
-│       and private datasets from version control
+│   └── Excluded environments, temporary files,
+│       private datasets and generated files
 │
 └── README.md
     └── Project documentation
 ```
 
-## 6. Installation & Execution
+---
+
+## 7. Installation & Execution
 
 ### Prerequisites
 
@@ -250,7 +358,7 @@ ExcelIQ/
 git clone https://github.com/Yogesh0806/ExcelIQ.git
 ```
 
-### Step 2: Navigate to the Project
+### Step 2: Navigate to the Project Directory
 
 ```bash
 cd ExcelIQ
@@ -270,7 +378,7 @@ python -m venv venv
 python3 -m venv venv
 ```
 
-### Step 4: Activate the Environment
+### Step 4: Activate the Virtual Environment
 
 **Windows PowerShell**
 
@@ -291,86 +399,104 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-### Step 6: Launch ExcelIQ
+### Step 6: Run the Application
 
 ```bash
 streamlit run app.py
 ```
 
-The application will be available locally at:
+The application will open in your default browser.
+
+Local application URL:
 
 ```text
 http://localhost:8501
 ```
 
-## 7. Data Processing & Privacy
+---
 
-ExcelIQ is designed to process uploaded datasets locally within the running Python application.
+## 8. Data Processing & Privacy
+
+ExcelIQ processes uploaded datasets within the environment where the Streamlit application is running.
 
 Key considerations:
 
 - No external AI or LLM API is required.
-- Dataset analysis is performed using local Python libraries.
-- Original and cleaned datasets are handled separately during the application session.
+- Data analysis is performed using Python libraries.
+- Original and cleaned datasets are maintained separately during the application session.
 - Export operations are initiated by the user.
-- Uploaded files should be handled responsibly, particularly when they contain confidential or personally identifiable information.
+- The application does not provide persistent database-backed dataset history.
+- Users should avoid uploading confidential or personally identifiable information to unsecured deployments.
 
-The application should be run in an appropriately secured local environment when processing sensitive business datasets.
-
-## 8. Performance & Design Considerations
-
-The application incorporates several practical considerations for spreadsheet analytics:
-
-- Configurable upload-size limits.
-- Configurable dataset preview limits.
-- Sampling limits for large scatter plots.
-- Controlled chart category counts.
-- Cached analytical calculations during Streamlit reruns.
-- Session-state management for dataset and workspace persistence.
-- Input validation and error handling.
-- Reusable functions within the main application.
-
-These design choices help maintain responsiveness while working with different dataset sizes.
-
-## 9. Future Development Scope
-
-Potential enhancements include:
-
-- Advanced data-validation rules and profiling.
-- Additional visualization and dashboard customization.
-- Time-series forecasting.
-- Advanced anomaly detection.
-- Extended statistical modelling.
-- Persistent analysis history.
-- Expanded reporting and export formats.
-- Automated testing and performance benchmarking.
-
-These enhancements represent potential future development and are not claimed as existing application functionality.
-
-## 10. Project Status
-
-**Status: Completed**
-
-ExcelIQ is an integrated spreadsheet analytics application focused on practical data-processing workflows, statistical analysis, interactive visualization, and accessible reporting.
-
-## 11. Author
-
-**Yogesh Yadav**
-
-Data Science Undergraduate | Data Analytics & Python
-
-- **GitHub:** [@Yogesh0806](https://github.com/Yogesh0806)
-- **LinkedIn:** [Yogesh Yadav](https://www.linkedin.com/in/yogesh-yadav-b0b457330/)
-- **Project Repository:** [ExcelIQ](https://github.com/Yogesh0806/ExcelIQ)
-
-## 12. License
-
-No open-source license has currently been specified for this repository. All rights are reserved by default.
+When deployed on a hosted server, uploaded data is processed in that server's application environment rather than on the user's local computer.
 
 ---
 
-<p align="center">
-  <strong>ExcelIQ</strong>
-  <br />
-  Turning spreadsheet data into structured, actionable insights.
-</p>
+## 9. Performance & Design Considerations
+
+The application incorporates several practical design considerations:
+
+- Configurable upload-size limits.
+- Configurable dataset preview limits.
+- Controlled chart category counts.
+- Sampling limits for large scatter plots.
+- Sampling for selected statistical and visualization operations.
+- Cached analytical calculations during Streamlit reruns.
+- Session-state management for dataset and workspace handling.
+- Input validation and error handling.
+- Reusable data-processing and visualization functions.
+
+These measures are intended to maintain application responsiveness across different dataset sizes.
+
+---
+
+## 10. Future Development Scope
+
+Potential future enhancements include:
+
+- Automated unit and integration testing.
+- Advanced data-validation rules.
+- Expanded data-profiling capabilities.
+- Additional visualization options.
+- Advanced anomaly detection.
+- Time-series forecasting.
+- Extended statistical modelling.
+- Persistent analysis history.
+- Additional reporting and export formats.
+- Performance benchmarking and optimization.
+
+These are potential enhancements and are not represented as currently implemented features.
+
+---
+
+## 11. Project Status
+
+**Status: Core Application Implemented**
+
+ExcelIQ brings spreadsheet ingestion, data-quality assessment, preprocessing, statistical analysis, interactive dashboards, rule-based insights, and data export together in one application.
+
+The project is structured to support further improvements in testing, performance, and analytical capabilities.
+
+---
+
+## 12. Author
+
+**Yogesh Yadav**
+
+Data Science Undergraduate | Data Analytics & Python | Power BI Analyst
+
+- **GitHub:** [@Yogesh0806](https://github.com/Yogesh0806)
+- **LinkedIn:** [Yogesh Yadav](https://www.linkedin.com/in/yogesh-yadav-b0b457330/)
+- **Project:** [ExcelIQ Repository](https://github.com/Yogesh0806/ExcelIQ)
+
+---
+
+## 13. License
+
+No open-source license has currently been added to this repository. All rights are reserved by default.
+
+---
+
+**ExcelIQ**
+
+*Turning spreadsheet data into structured, actionable insights.*
